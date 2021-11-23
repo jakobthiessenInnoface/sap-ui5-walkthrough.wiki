@@ -1,0 +1,1 @@
+Methods beginning with "_" (i.e.: _helloDialog) indicate that they are private.
